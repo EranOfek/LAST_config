@@ -2,6 +2,6 @@ PromptMirrorLock :  false
 
 PhysicalAddress : pci-0000:45:00.1-usb-0:4.4:1.0 # The physical adress of the (USB) port to which the focuser is connected.
 
-FocusValT20 : 34324.209460
+FocusValT20 : 34330.007319
 FocusTempDeriv : 16.366
 
