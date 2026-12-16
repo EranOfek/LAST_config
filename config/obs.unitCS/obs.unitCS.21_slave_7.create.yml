@@ -14,4 +14,4 @@ RemoteTelescopes  :  '{}' # syntax: {[indices for first slave], [indices for sec
 CameraDriver : ['inst.QHYccd']
 
 # focuser drivers (as many as LocalTelescopes)
-FocuserDriver : []
+FocuserDriver : ["obs.remoteClass('Unit.Focuser{3}',obs.util.Messenger('last21w',9503))"]
