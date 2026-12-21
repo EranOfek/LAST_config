@@ -1,4 +1,4 @@
-HAMotorDirection  : 1 # +1 or -1
+HAMotorDirection  : -1 # +1 or -1
 DecMotorDirection : 1 # +1 or -1
 
 DefaultHAZeroPositionTicks  : 0 # reading of the HA encoder on the meridian
